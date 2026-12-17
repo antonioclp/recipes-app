@@ -15,14 +15,15 @@
 
 > Nova versão do app de receitas, reescrita com Next.js e TypeScript.
 
-> [!IMPORTANT]
-> Projeto em fase inicial: por enquanto há apenas a estrutura base. A versão original, feita na Trybe, está em [project-recipes-app](https://github.com/antonioclp/project-recipes-app).
+> [!NOTE]
+> Projeto de estudo interrompido em fase inicial: há a camada de consumo da API [TheMealDB](https://www.themealdb.com/api.php) e a seleção de receitas por categoria e região. A versão original, feita na Trybe, está em [project-recipes-app](https://github.com/antonioclp/project-recipes-app).
 
 ## Tecnologias
 
 | Camada | Tecnologias |
 | --- | --- |
 | Front-end | Next.js 14, React 18, TypeScript |
+| API | TheMealDB |
 | Qualidade | ESLint, Prettier |
 
 ## Requisitos
